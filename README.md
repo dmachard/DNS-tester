@@ -33,10 +33,19 @@
 
 ## 🚀 Getting Started
 
+> 🧩 Why a docker service and not just a script?
+> 
+> **DNS Tester** is designed as an **API and observability backend**, meant to sit behind a UI, other backends or a monitoring stack. Several users or jobs can trigger tests at the same time across many DNS caches and protocols. Docker Compose is the packaging for that: the stack (API, Prometheus metrics) is easy to deploy. 
+
 To get started quickly with Docker Compose:
 
 ```bash
 sudo docker compose up -d
+```
+
+The CLI is a convenient client on top of the API, handy for quick checks and automation.
+
+```bash
 sudo docker compose exec api dnstester-cli internal.company.com
 ```
 
@@ -45,6 +54,7 @@ For more detailed setup and usage instructions, see:
 - [CLI Guide](docs/CLI_GUIDE.md) 
 - [Configuration](docs/CONFIG.md)
 - [Prometheus Monitoring](docs/MONITORING.md)
+
 
 ## 👥 Contributions
 
