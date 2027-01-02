@@ -1,11 +1,11 @@
 celery==5.7.0
-redis==8.2.0
-fastapi==0.165.0
-uvicorn==0.55.0
+redis==8.2.1
+fastapi==0.170.3
+uvicorn==0.58.0
 pydantic==2.14.4
 pytest==9.2.0
 pytest-mock==3.17.0
 httpx==0.29.0
-prometheus-client==0.26.0
+prometheus-client==0.27.0
 requests==2.34.2
-pyyaml==6.0.4
+pyyaml==6.0.5
